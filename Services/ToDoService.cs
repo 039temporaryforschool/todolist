@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
-using ToDoList.Data;
-using ToDoList.Models;
+using TodoList.Data;
+using TodoList.Models;
 
-namespace ToDoList.Services;
+namespace TodoList.Services;
 
 public class ToDoService
 {
@@ -47,11 +47,19 @@ public class ToDoService
         await _db.SaveChangesAsync();
     }
 
-    public async Task DeleteAsync(Guid id)
+    public async Task RemoveAsync(Guid id)
     {
         var item = await _db.ToDoItems.FindAsync(id);
-        if (item == null) return;
-        _db.ToDoItems.Remove(item);
+        if (item != null)
+        {
+            _db.ToDoItems.Remove(item);
+            await _db.SaveChangesAsync();
+        }
+    }
+
+    public async Task UpdateAsync(ToDoItem item)
+    {
+        _db.ToDoItems.Update(item);
         await _db.SaveChangesAsync();
     }
 }

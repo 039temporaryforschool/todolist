@@ -1,12 +1,13 @@
 using Microsoft.EntityFrameworkCore;
-using ToDoList.Models;
+using TodoList.Models;
 
-namespace ToDoList.Data;
+namespace TodoList.Data;
 
 public class ToDoDbContext : DbContext
 {
     public ToDoDbContext(DbContextOptions<ToDoDbContext> options) : base(options) { }
 
+    // EF Core DbSet
     public DbSet<ToDoItem> ToDoItems { get; set; } = null!;
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)

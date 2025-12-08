@@ -108,6 +108,7 @@ C:\TodoList\obj\Debug\net9.0\TodoList.AssemblyInfo.cs
 C:\TodoList\obj\Debug\net9.0\TodoList.csproj.CoreCompileInputs.cache
 C:\TodoList\obj\Debug\net9.0\TodoList.MvcApplicationPartsAssemblyInfo.cs
 C:\TodoList\obj\Debug\net9.0\TodoList.MvcApplicationPartsAssemblyInfo.cache
+C:\TodoList\obj\Debug\net9.0\TodoList.sourcelink.json
 C:\TodoList\obj\Debug\net9.0\rjimswa.dswa.cache.json
 C:\TodoList\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 C:\TodoList\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
